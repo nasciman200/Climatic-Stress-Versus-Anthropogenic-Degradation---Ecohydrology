@@ -26,13 +26,13 @@ A pesquisa investiga o desacoplamento entre os impactos de fatores climáticos (
 * **`Script_Temperatura.js`**  
   Extrai e harmoniza as séries temporais de temperatura média do ar a 2 metros derivadas da reanálise ERA5-Land.
 
-### 2. Rotinas de Análise Estatística (Python - `.py`)
+### 2. Rotinas de Análise Estatística (Python )
 
-* **`A1-Analise_de_Drivers_NPP.py`**  
+* **`A1-Analise_de_Drivers_NPP`**  
   Executa o cálculo de tendências temporais via Theil-Sen e Mann-Kendall, modelagem não linear com Random Forest para ranqueamento dos preditores ambientais e avaliação da dominância espacial dos drivers de produtividade.
-* **`Qui_quadrado.py`**  
+* **`Qui_quadrado`**  
   Realiza o teste de independência Qui-Quadrado ($\chi^2$) e a análise de resíduos padronizados para avaliar a correlação entre as trajetórias de transição da vegetação e os declínios ou aumentos de produtividade.
-* **`Standalone_Validation_Scatter_Plot_with_RMSE_and_BIAS.py`**  
+* **`Standalone_Validation_Scatter_Plot_with_RMSE_and_BIAS`**  
   Gera a validação cruzada entre as estimativas regionais de NPP calculadas pelo modelo CASA e o produto orbital de referência MODIS (MOD17A55), calculando $R^2$, RMSE e BIAS.
 
 ---
